@@ -1,0 +1,2 @@
+# 웹에서 .git 폴더와 .gitignore 가 보이지 않게 막음
+RedirectMatch 404 /\.git

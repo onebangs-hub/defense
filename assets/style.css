@@ -1,0 +1,41 @@
+* { box-sizing: border-box; }
+html, body {
+    margin: 0; height: 100%; background: #0d0f0c; overflow: hidden;
+    font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    color: #e8e6d8; -webkit-user-select: none; user-select: none;
+}
+#stage { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+#game { display: block; background: #3a3d2a; touch-action: none; cursor: crosshair; }
+.overlay {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    background: rgba(8, 10, 7, .78); padding: 16px; overflow: auto;
+}
+.hidden { display: none; }
+.panel {
+    width: 100%; max-width: 520px; max-height: 100%; overflow: auto;
+    background: linear-gradient(#34372c, #23251d); border: 2px solid #6d6a52; border-radius: 10px;
+    padding: 22px 26px; box-shadow: 0 12px 40px rgba(0, 0, 0, .6); text-align: center;
+}
+.panel h1 { margin: 0 0 6px; font-size: 30px; letter-spacing: 2px; color: #f2e9b8; }
+.panel h2 { margin: 16px 0 6px; font-size: 15px; color: #b9b596; border-top: 1px solid #55533f; padding-top: 12px; }
+.sub { margin: 0 0 14px; font-size: 14px; line-height: 1.5; color: #c9c6ae; }
+.diff { display: flex; gap: 8px; justify-content: center; margin-bottom: 12px; }
+button {
+    font: inherit; color: #e8e6d8; background: #4a4c3c; border: 1px solid #77745a; border-radius: 6px;
+    padding: 8px 16px; cursor: pointer;
+}
+button:hover { background: #5a5c49; }
+.diff button.on { background: #7a6a1e; border-color: #d8c25a; color: #fff6c8; }
+button.big { display: block; width: 100%; padding: 12px; font-size: 18px; font-weight: bold; background: #5f7a2a; border-color: #a5c95a; margin-top: 6px; }
+button.big:hover { background: #6f8f31; }
+.help { text-align: left; font-size: 13px; line-height: 1.6; color: #b9b69f; margin: 14px 0 0; padding-left: 18px; }
+.rank { text-align: left; margin: 0; padding-left: 26px; font-size: 14px; line-height: 1.7; }
+.rank li.empty { list-style: none; margin-left: -26px; text-align: center; color: #8f8c76; }
+.rank .sc { float: right; color: #f2e9b8; }
+.rank .mt { color: #8f8c76; font-size: 12px; margin-left: 6px; }
+.save { display: flex; gap: 8px; }
+.save input {
+    flex: 1; min-width: 0; font: inherit; padding: 8px 10px; border-radius: 6px; border: 1px solid #77745a;
+    background: #1b1c16; color: #fff; -webkit-user-select: text; user-select: text;
+}
+.msg { min-height: 18px; margin: 6px 0 0; font-size: 13px; color: #e0b060; }

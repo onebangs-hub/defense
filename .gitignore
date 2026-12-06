@@ -1,0 +1,9 @@
+# 순위 저장 파일 (서버마다 다름)
+data/scores.json
+# Blender 렌더 임시 결과
+b3d/out/
+# 백업·시스템 파일
+*.bak
+Thumbs.db
+desktop.ini
+__pycache__/
